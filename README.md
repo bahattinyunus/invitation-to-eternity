@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿<div align="center">
 
   <img src="./assets/banner.jpg" alt="Ebediyet Yolcusuna Davet — Yapay Zekâ Çağında Medrese-i Nuriye" width="100%" />
